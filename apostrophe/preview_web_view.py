@@ -17,8 +17,8 @@ import webbrowser
 
 import gi
 
-gi.require_version('WebKit2', '5.0')
-from gi.repository import WebKit2, GLib, GObject
+gi.require_version('WebKit', '6.0')
+from gi.repository import WebKit as WebKit2, GLib, GObject
 
 
 class PreviewWebView(WebKit2.WebView):

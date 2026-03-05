@@ -22,8 +22,8 @@ import gi
 from apostrophe.preview_renderer import PreviewRenderer
 from apostrophe.settings import Settings
 
-gi.require_version('WebKit2', '5.0')
-from gi.repository import WebKit2, GLib, Gtk, GObject
+gi.require_version('WebKit', '6.0')
+from gi.repository import WebKit as WebKit2, GLib, Gtk, GObject
 
 from apostrophe.preview_converter import PreviewConverter
 from apostrophe.preview_web_view import PreviewWebView
